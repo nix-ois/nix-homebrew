@@ -1,7 +1,7 @@
 {
   inputs = {
     homebrew = {
-      url = "github:homebrew/brew/7.0.18";
+      url = "github:homebrew/brew/7.0.19";
       flake = false;
     };
 
